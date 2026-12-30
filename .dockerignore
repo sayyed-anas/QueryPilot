@@ -1,0 +1,9 @@
+node_modules
+dist
+.querypilot
+.env
+.env.*
+*.log
+.git
+.github
+.vercel

@@ -1,0 +1,17 @@
+signup_date,city,plan,seats,revenue
+2026-09-01,Pune,Team,5,2500
+2026-10-12,Pune,Starter,1,350
+2026-09-17,Hyderabad,Team,4,2000
+2026-09-27,Nagpur,Pro,3,1350
+2026-10-05,Pune,Pro,2,900
+2026-10-09,Hyderabad,Starter,1,350
+2026-10-16,Nagpur,Team,8,4000
+2026-10-20,Mumbai,Team,6,3000
+2026-11-01,Pune,Team,10,5000
+2026-11-06,Hyderabad,Pro,3,1350
+2026-11-11,Mumbai,Starter,1,350
+2026-12-02,Hyderabad,Starter,1,350
+2026-12-01,Pune,Starter,1,350
+2026-12-03,Hyderabad,Team,6,3000
+2026-12-08,Nagpur,Team,5,2500
+2026-12-10,Mumbai,Pro,3,1350
